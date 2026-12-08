@@ -2,7 +2,7 @@
 
 A bakery and kitchen website concept: pizza, burgers, pastries, donuts and cakes, ordered on WhatsApp in under a minute.
 
-**Live site:** link coming soon
+**Live site:** [sweet-and-crispy.vercel.app](https://sweet-and-crispy.vercel.app)
 
 ![Sweet & Crispy homepage on desktop](screenshots/home-desktop.jpg)
 
