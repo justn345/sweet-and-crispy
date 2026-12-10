@@ -44,4 +44,4 @@ See the [full homepage on desktop](screenshots/home-desktop-full.jpg) or [on a p
 
 Sweet & Crispy is a concept project by **CFI Builds**. The business details, reviews and team shown on the site are samples.
 
-The source code is private. Want a site like this for your restaurant, bakery or café? Email **cfi.builds.ltd@gmail.com**.
+The source code is private.
